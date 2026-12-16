@@ -6,7 +6,7 @@
     <Nullable>enable</Nullable>
 
 	<PackageId>PrimeNG.NET</PackageId>
-	<Version>1.3.0</Version>
+	<Version>1.4.0</Version>
 	<Authors>tecno14</Authors>
 	<Company>tecno14</Company>
 	<Description>PrimeNG.NET – PrimeNG-style filtering/sorting/paging for .NET</Description>

@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.4.0
+
+### Breaking
+
+- Target framework is now **.NET 11** (`net11.0`). Consumers must use .NET 11 or later.
+
 ## 1.3.0
 
 ### Added
@@ -10,7 +16,6 @@
 
 ### Changed
 
-- Target framework bumped to **.NET 11** (`net11.0`).
 - NuGet dependencies bumped (EF Core / logging abstractions **10.0.16**, System.Linq.Dynamic.Core **1.8.1**).
 
 ## 1.2.1
