@@ -21,7 +21,7 @@ PrimeNG tables with `[lazy]="true"` POST or GET a predictable request shape. Eac
 | Dependency | Version (this repo) |
 |------------|---------------------|
 | .NET | 11.0 |
-| [Entity Framework Core](https://www.nuget.org/packages/Microsoft.EntityFrameworkCore) | 10.x |
+| [Entity Framework Core](https://www.nuget.org/packages/Microsoft.EntityFrameworkCore) | 11.x |
 | [System.Linq.Dynamic.Core](https://www.nuget.org/packages/System.Linq.Dynamic.Core) | 1.8.x |
 
 The library is built for **EF Core** (`CountAsync`, `ToListAsync`, `EF.Property`, `EF.Functions.Like`). In-memory `IQueryable` providers may not support all expressions.

@@ -5,6 +5,8 @@
 ### Breaking
 
 - Target framework is now **.NET 11** (`net11.0`). Consumers must use .NET 11 or later.
+- Entity Framework Core dependency bumped to **11.x** (`11.0.1`).
+
 
 ## 1.3.0
 
