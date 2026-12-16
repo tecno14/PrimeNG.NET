@@ -1,5 +1,18 @@
 # Changelog
 
+## 1.3.0
+
+### Added
+
+- **`PrimeNgQueryCustomization<T>`** — register custom string filters and sorts for table keys that are not stock mapped properties (computed labels, nested lookups, pre-projection fields). Matched keys are applied on a cloned request and stripped before stock filter/sort.
+- **`ProcessAsync` overload** with `PrimeNgQueryCustomization<T>` for entity queries.
+- **Projection overload** `ProcessAsync<TEntity, TDto>(query, request, projection, customization?, …)` — applies customizations on the entity query, then `Select`s to the DTO and runs stock PrimeNG filter/sort/page on the projected query.
+
+### Changed
+
+- Target framework bumped to **.NET 11** (`net11.0`).
+- NuGet dependencies bumped (EF Core / logging abstractions **10.0.16**, System.Linq.Dynamic.Core **1.8.1**).
+
 ## 1.2.1
 
 ### Fixed
